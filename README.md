@@ -15,7 +15,7 @@ A responsive portfolio showcasing full-stack web applications, cybersecurity pen
 - Limpopo Varsity Hackathon 2025: 4th Annual LVH (Hack4Mzansi) collaborative software solution at the University of Limpopo.
 - DDoS Causal Onset Back-Tracing (COBT): AI research collaboration supporting Honours research with traffic analysis and detection models.
 - ThinkAble Website: Accessibility-first web platform supporting neurodiverse students, especially students with dyslexia.
-- Cybersecurity Practice: 94-day TryHackMe streak, networking protocols, Linux fundamentals, and Wireshark packet analysis.
+- Cybersecurity Practice: 94-day longest TryHackMe streak, networking protocols, Linux fundamentals, and Wireshark packet analysis.
 
 ---
 
