@@ -1068,7 +1068,7 @@
                 Molemo Shaun<br>
                 <span class="highlight">Kekana</span><span class="typing-cursor"></span>
             </h1>
-            <p class="hero-tagline">University Student in Limpopo · Coding, Security & Data</p>
+            <p class="hero-tagline">University of Limpopo Student · Coding, Security & Data</p>
             <p class="hero-desc">
                 Welcome to my portfolio! I am finishing my final year in Computer Science and Statistics. I enjoy solving practical problems: helping students learn to code in the university labs, building web apps from scratch, and practicing network security every single day.
             </p>
@@ -1098,7 +1098,7 @@
         <div class="stat-card">
             <div class="stat-icon icon-purple"><i class="fas fa-laptop-code"></i></div>
             <div>
-                <div class="stat-number">5<span>+</span></div>
+                <div class="stat-number">7<span>+</span></div>
                 <div class="stat-label">Projects Built</div>
             </div>
         </div>
@@ -1208,9 +1208,11 @@
                     <h3>Databases & Cloud</h3>
                 </div>
                 <div class="skill-tags">
-                    <span class="skill-tag"><i class="fas fa-database" style="color: #336791;"></i> PostgreSQL</span>
-                    <span class="skill-tag"><i class="fas fa-terminal" style="color: var(--green);"></i> Writing Queries</span>
+                    <span class="skill-tag"><i class="fas fa-database" style="color: #336791;"></i> PostgreSQL 18</span>
+                    <span class="skill-tag"><i class="fas fa-server" style="color: #cc2927;"></i> SQL Server (T-SQL)</span>
+                    <span class="skill-tag"><i class="fas fa-terminal" style="color: var(--green);"></i> pgAdmin 4 & Queries</span>
                     <span class="skill-tag"><i class="fas fa-cloud" style="color: #00e699;"></i> Neon Cloud</span>
+                    <span class="skill-tag"><i class="fas fa-fire" style="color: #ffca28;"></i> Firebase</span>
                     <span class="skill-tag"><i class="fas fa-sitemap" style="color: var(--accent-light);"></i> Database Design</span>
                 </div>
             </div>
@@ -1236,11 +1238,12 @@
                 <div class="skill-tags">
                     <span class="skill-tag"><i class="fas fa-chart-line" style="color: #0077c8;"></i> SAS</span>
                     <span class="skill-tag"><i class="fas fa-chart-pie" style="color: #cf102d;"></i> SPSS</span>
-                    <span class="skill-tag"><i class="fab fa-python" style="color: #3776ab;"></i> Python Data Analysis</span>
+                    <span class="skill-tag"><i class="fab fa-python" style="color: #3776ab;"></i> Python (pandas)</span>
+                    <span class="skill-tag"><i class="fas fa-chart-bar" style="color: #f2c811;"></i> Power BI</span>
                     <span class="skill-tag"><i class="fas fa-balance-scale" style="color: var(--green);"></i> Hypothesis Testing</span>
                     <span class="skill-tag"><i class="fas fa-chart-area" style="color: var(--orange);"></i> Regression Analysis</span>
                     <span class="skill-tag"><i class="fas fa-dice" style="color: var(--accent-light);"></i> Probability</span>
-                    <span class="skill-tag"><i class="fas fa-lightbulb" style="color: #ffd166;"></i> Data Interpretation</span>
+                    <span class="skill-tag"><i class="fas fa-lightbulb" style="color: #ffd166;"></i> Exploratory Data Analysis</span>
                 </div>
             </div>
             <div class="skill-category">
@@ -1308,11 +1311,61 @@
         <div class="filter-bar">
             <button class="filter-btn active" data-filter="all">All Projects</button>
             <button class="filter-btn" data-filter="web">Full-Stack & Web</button>
+            <button class="filter-btn" data-filter="data">Data & Databases</button>
             <button class="filter-btn" data-filter="security">Cybersecurity & AI</button>
             <button class="filter-btn" data-filter="hackathon">Hackathons</button>
         </div>
 
         <div class="projects-grid">
+            <div class="project-card" data-category="data">
+                <div class="project-banner" style="background: linear-gradient(135deg, #0d1f33, #173a5e, #0a2a3a);">
+                    <i class="fas fa-database" style="color: var(--cyan)"></i>
+                </div>
+                <div class="project-body">
+                    <p class="project-type">Database Administration · Group Project</p>
+                    <h3 class="project-title">AdventureWorks 2022 DBA System</h3>
+                    <p class="project-desc">
+                        Our final-year database administration group project at the University of Limpopo. Working as database administrators on the AdventureWorks 2022 database in SQL Server, we built stored procedures, automated backups, security roles, and system monitoring alerts.
+                    </p>
+                    <div class="project-tech">
+                        <span>SQL Server</span>
+                        <span>T-SQL</span>
+                        <span>SSMS</span>
+                        <span>SQL Server Agent</span>
+                        <span>Database Security</span>
+                    </div>
+                    <div class="project-links">
+                        <a href="https://github.com/molemoshaun123/adventureworks-dba-management-system" target="_blank" class="project-link">
+                            <i class="fab fa-github"></i> GitHub Repo
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="project-card" data-category="data">
+                <div class="project-banner" style="background: linear-gradient(135deg, #102a1a, #1d4a32, #0f2a3a);">
+                    <i class="fas fa-chart-line" style="color: var(--green)"></i>
+                </div>
+                <div class="project-body">
+                    <p class="project-type">Data Analysis · SQL & Power BI</p>
+                    <h3 class="project-title">E-Commerce Sales & Retention Analysis</h3>
+                    <p class="project-desc">
+                        An end-to-end data project studying over 311,000 real e-commerce records from the Olist dataset. I built a normalized PostgreSQL 18 database, loaded the data with bulk SQL scripts, and used Python (pandas) and Power BI to track monthly sales, repeat customers, and delivery delays.
+                    </p>
+                    <div class="project-tech">
+                        <span>PostgreSQL 18</span>
+                        <span>SQL</span>
+                        <span>Python (pandas)</span>
+                        <span>Power BI</span>
+                        <span>pgAdmin 4</span>
+                    </div>
+                    <div class="project-links">
+                        <a href="https://github.com/molemoshaun123/ecommerce-sql-powerbi-analysis" target="_blank" class="project-link">
+                            <i class="fab fa-github"></i> GitHub Repo
+                        </a>
+                    </div>
+                </div>
+            </div>
             <div class="project-card" data-category="web">
                 <div class="project-banner ai-workshop">
                     <i class="fas fa-car" style="color: var(--accent-light)"></i>

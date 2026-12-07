@@ -11,6 +11,8 @@ Personal portfolio of Molemo Shaun Kekana, Final-Year BSc Mathematical Science s
 A responsive portfolio showcasing full-stack web applications, cybersecurity penetration testing practice, laboratory leadership, and statistics projects.
 
 ### Featured Projects
+- AdventureWorks 2022 DBA System: Final-year SQL Server database administration group project with stored procedures, automation, security, and monitoring.
+- E-Commerce Sales & Retention Analysis: End-to-end PostgreSQL 18, Python (pandas), and Power BI analysis of 311,532 Olist e-commerce records.
 - AI Workshop Management System: Full-stack vehicle repair platform with 11 Google Gemini AI features (Live Demo: https://ai-workshop-21js.vercel.app).
 - Limpopo Varsity Hackathon 2025: 4th Annual LVH (Hack4Mzansi) collaborative software solution at the University of Limpopo.
 - DDoS Causal Onset Back-Tracing (COBT): AI research collaboration supporting Honours research with traffic analysis and detection models.
