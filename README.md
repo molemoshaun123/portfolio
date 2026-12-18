@@ -2,7 +2,7 @@
 
 Live Demo: https://molemoshaun123.github.io/portfolio/
 
-Personal portfolio of Molemo Shaun Kekana, Final-Year BSc Mathematical Science student majoring in Computer Science and Statistics at the University of Limpopo.
+Personal portfolio of Molemo Shaun Kekana, BSc Mathematical Science graduate majoring in Computer Science and Statistics at the University of Limpopo (completed November 2026).
 
 ---
 
