@@ -12,7 +12,7 @@ A responsive portfolio showcasing full-stack web applications, cybersecurity pen
 
 ### Featured Projects
 - AdventureWorks 2022 DBA System: Final-year SQL Server database administration group project with stored procedures, automation, security, and monitoring.
-- E-Commerce Sales & Retention Analysis: End-to-end PostgreSQL 18, Python (pandas), and Power BI analysis of 311,532 Olist e-commerce records.
+- Brazilian E-Commerce (Olist) Sales Analysis: PostgreSQL 18, Python (pandas), and Power BI analysis of 96,478 delivered orders (311,532 records loaded).
 - AI Workshop Management System: Full-stack vehicle repair platform with 11 Google Gemini AI features (Live Demo: https://ai-workshop-21js.vercel.app).
 - Limpopo Varsity Hackathon 2025: 4th Annual LVH (Hack4Mzansi) collaborative software solution at the University of Limpopo.
 - DDoS Causal Onset Back-Tracing (COBT): AI research collaboration supporting Honours research with traffic analysis and detection models.
@@ -28,7 +28,7 @@ A responsive portfolio showcasing full-stack web applications, cybersecurity pen
 - Programming Languages: Python, Java, C++, SQL
 - Software Development: Full-Stack Development, Object-Oriented Programming, Debugging, Version Control (Git), Working with APIs
 - Databases: SQL, PostgreSQL, Neon (cloud PostgreSQL), Database Design, Writing Queries
-- Statistics and Data Analysis: SAS, SPSS, Descriptive Statistics, Probability, Hypothesis Testing, Regression Analysis, Data Interpretation, Data Analysis with Python
+- Statistics and Data Analysis: SAS, Descriptive Statistics, Probability, Hypothesis Testing, Regression Analysis, Data Interpretation, Data Analysis with Python, Power BI (DAX)
 - Web Development: React, Node.js, Express.js, Tailwind CSS
 - Tools and Deployment: Git, GitHub, Vercel, Render, Neon
 - Soft Skills: Leadership, Team Coordination, Communication, Problem Solving, Student Support

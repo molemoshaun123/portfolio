@@ -745,6 +745,17 @@
             z-index: 1;
             filter: drop-shadow(0 0 20px rgba(108, 99, 255, 0.5));
         }
+        .project-banner img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            object-position: top;
+            display: block;
+            transition: transform 0.4s ease;
+        }
+        .project-card:hover .project-banner img {
+            transform: scale(1.04);
+        }
         .project-body { padding: 1.8rem; }
         .project-type {
             font-family: var(--font-mono);
@@ -1131,7 +1142,7 @@
                     Over the past two years, I have worked directly in our campus computer labs as a <strong>Student Laboratory Supervisor</strong> and <strong>Lab Assistant</strong>. My day-to-day work is very hands-on: I keep lab machines updated, manage student logins on Active Directory, and sit down with students to help them write and debug code in C++, Java, and SQL.
                 </p>
                 <p>
-                    When I am building my own projects, I create full-stack web applications backed by real SQL databases. I also spend time analyzing datasets with tools like <strong>SAS, SPSS, SQL, Power BI, and Python (pandas)</strong>, and practicing penetration testing and packet analysis on TryHackMe.
+                    When I am building my own projects, I create full-stack web applications backed by real SQL databases. I also spend time analyzing datasets with tools like <strong>SAS, SQL, Power BI, and Python (pandas)</strong>, and learning penetration testing and packet analysis on TryHackMe.
                 </p>
                 <p>
                     Now that I have finished my degree, I am ready to bring my energy, curiosity, and practical skills into graduate and entry-level roles in <strong>Software Development, Data Analysis, Database Administration, IT Support, or Cybersecurity</strong>.
@@ -1237,7 +1248,6 @@
                 </div>
                 <div class="skill-tags">
                     <span class="skill-tag"><i class="fas fa-chart-line" style="color: #0077c8;"></i> SAS</span>
-                    <span class="skill-tag"><i class="fas fa-chart-pie" style="color: #cf102d;"></i> SPSS</span>
                     <span class="skill-tag"><i class="fab fa-python" style="color: #3776ab;"></i> Python (pandas)</span>
                     <span class="skill-tag"><i class="fas fa-chart-bar" style="color: #f2c811;"></i> Power BI</span>
                     <span class="skill-tag"><i class="fas fa-balance-scale" style="color: var(--green);"></i> Hypothesis Testing</span>
@@ -1275,9 +1285,9 @@
                     <h3 class="timeline-title">Student Laboratory Supervisor</h3>
                     <p class="timeline-subtitle">University of Limpopo · Team Lead & IT Support</p>
                     <ul class="timeline-list">
-                        <li>Led our team of student assistants and made sure the computer lab ran smoothly every day.</li>
-                        <li>Installed new software, handled system updates, and kept lab machines healthy like an IT technician.</li>
-                        <li>Managed student logins and performed account password resets using Windows Active Directory.</li>
+                        <li>Led our team of student assistants and made sure the computer lab ran smoothly.</li>
+                        <li>Handled software installation, computer updates, and troubleshooting in the lab.</li>
+                        <li>Managed student logins and performed password resets using Windows Active Directory.</li>
                         <li>Worked one-on-one with students who got stuck on programming, database queries, and homework.</li>
                         <li>Broke down difficult statistics and data concepts into simple, everyday language so students could understand.</li>
                         <li>Awarded the Certificate of Distinguished Service and Recognition for leadership and professionalism.</li>
@@ -1293,7 +1303,7 @@
                     <ul class="timeline-list">
                         <li>Guided students step-by-step through their first programming assignments in C++, Java, and SQL.</li>
                         <li>Showed students how to test, write, and fix SQL queries without crashing their databases.</li>
-                        <li>Diagnosed software errors and resolved computer crashes across lab workstations.</li>
+                        <li>Provided lab support including software installation, computer updates, troubleshooting, and password resets.</li>
                         <li>Used my statistics background to help students interpret what their data graphs and charts really meant.</li>
                         <li>Received Certificates of Merit in both 2024 and 2025 for outstanding student support.</li>
                     </ul>
@@ -1319,13 +1329,13 @@
         <div class="projects-grid">
             <div class="project-card" data-category="data">
                 <div class="project-banner" style="background: linear-gradient(135deg, #0d1f33, #173a5e, #0a2a3a);">
-                    <i class="fas fa-database" style="color: var(--cyan)"></i>
+                    <img src="https://raw.githubusercontent.com/molemoshaun123/adventureworks-dba-management-system/main/Demonstrations/PartA/monthly%20sales%20report.png" alt="AdventureWorks 2022 Monthly Sales Report in SQL Server" loading="lazy">
                 </div>
                 <div class="project-body">
                     <p class="project-type">Database Administration · Group Project</p>
                     <h3 class="project-title">AdventureWorks 2022 DBA System</h3>
                     <p class="project-desc">
-                        Our final-year database administration group project at the University of Limpopo. Working as database administrators on the AdventureWorks 2022 database in SQL Server, we built stored procedures, automated backups, security roles, and system monitoring alerts.
+                        Our final-year database administration group project at the University of Limpopo. We worked together as a team helping each other across the whole Microsoft SQL Server system on AdventureWorks 2022, covering stored procedures, role-based security, query optimisation, backup and recovery, audit triggers, email alerts, and scheduled maintenance.
                     </p>
                     <div class="project-tech">
                         <span>SQL Server</span>
@@ -1344,19 +1354,19 @@
 
             <div class="project-card" data-category="data">
                 <div class="project-banner" style="background: linear-gradient(135deg, #102a1a, #1d4a32, #0f2a3a);">
-                    <i class="fas fa-chart-line" style="color: var(--green)"></i>
+                    <img src="https://raw.githubusercontent.com/molemoshaun123/ecommerce-sql-powerbi-analysis/main/screenshots/olist_executive_dashboard.png" alt="Olist E-Commerce Executive Dashboard" loading="lazy">
                 </div>
                 <div class="project-body">
-                    <p class="project-type">Data Analysis · SQL & Power BI</p>
-                    <h3 class="project-title">E-Commerce Sales & Retention Analysis</h3>
+                    <p class="project-type">Data Analysis · SQL, Python & Power BI</p>
+                    <h3 class="project-title">Brazilian E-Commerce (Olist) Sales Analysis</h3>
                     <p class="project-desc">
-                        An end-to-end data project studying over 311,000 real e-commerce records from the Olist dataset. I built a normalized PostgreSQL 18 database, loaded the data with bulk SQL scripts, and used Python (pandas) and Power BI to track monthly sales, repeat customers, and delivery delays.
+                        Designed a PostgreSQL 18 schema, loaded 311,532 records, and analysed 96,478 delivered orders using SQL CTEs and window functions. I made the charts with Python (pandas), and built the data model and four DAX measures in Power BI. São Paulo had 38.3% of merchandise revenue, with delivery averaging 8.3 days there and 18.8 days in Bahia.
                     </p>
                     <div class="project-tech">
                         <span>PostgreSQL 18</span>
                         <span>SQL</span>
                         <span>Python (pandas)</span>
-                        <span>Power BI</span>
+                        <span>Power BI & DAX</span>
                         <span>pgAdmin 4</span>
                     </div>
                     <div class="project-links">
@@ -1403,7 +1413,7 @@
                     <p class="project-type">Hackathon · Team Prototype</p>
                     <h3 class="project-title">Limpopo Varsity Hackathon 2025</h3>
                     <p class="project-desc">
-                        Built a working software prototype during the 4th Annual Limpopo Varsity Hackathon (Hack4Mzansi) at the University of Limpopo. Teaming up with other student innovators, we designed solutions combining AI and smart devices to help tackle youth unemployment and community safety in our local area.
+                        I helped with web development on our team prototype at the 4th Annual Limpopo Varsity Hackathon (Hack4Mzansi) at the University of Limpopo, where teams used AI and IoT to tackle local challenges.
                     </p>
                     <div class="project-tech">
                         <span>Hackathon</span>
@@ -1428,7 +1438,7 @@
                     <p class="project-type">Cybersecurity Research Collaboration</p>
                     <h3 class="project-title">DDoS Causal Onset Back-Tracing (COBT)</h3>
                     <p class="project-desc">
-                        Partnered with a university Honours student on an important cybersecurity problem: when a website gets flooded by a DDoS attack, it is hard to tell where it started. We built Python analysis scripts to inspect sudden traffic spikes and trace back the initial attack source.
+                        Built to help an Honours student with their research project. The Python project uses simulated network traffic to detect the start of a DDoS attack and rank likely controlling computers.
                     </p>
                     <div class="project-tech">
                         <span>Cybersecurity</span>
@@ -1505,7 +1515,7 @@
                 </div>
                 <h3 style="font-size: 1.4rem; font-weight: 800; margin-bottom: 0.8rem; color: #fff;">Hands-on Cybersecurity & Networking Practice</h3>
                 <p style="color: var(--text-secondary); font-size: 0.95rem; margin-bottom: 1.2rem; line-height: 1.6;">
-                    I practice network defense and security fundamentals daily on TryHackMe. I have completed modules covering HTTP, local networks, Windows basics, the security CIA triad, and Linux command-line tools, along with live packet analysis using Wireshark.
+                    I have completed TryHackMe modules covering HTTP, local networks, Windows basics, the security CIA triad, and Linux command-line tools, along with packet analysis using Wireshark. My longest streak was 94 days (currently paused).
                 </p>
                 <a href="https://tryhackme.com/p/molemoshaun373?utm_campaign=social_share&utm_medium=social&utm_content=profile&cardVersion=240790419bd9&utm_source=copy&share_date=2026-11-16&sharerId=6807d46ef329d444bbdf8257" target="_blank" class="btn btn-outline" style="border-color: var(--red); color: #fff;">
                     <i class="fas fa-external-link-alt"></i> View Verified TryHackMe Profile
